@@ -6,7 +6,7 @@ See the [example output](https://github.com/andyrat33/netflow_flows/wiki/Example
 
 I wondered if I could create a way of visualise the flows from the data to understand duplication and to better plan new collection.
 
-I had previously worked for a global high street bank that had net flow collection going into the SIEM and understanding and removing duplication was a difficult task when your networks span 22 countries with 50,000 endpoints.
+I had previously worked for a global high street bank that had netflow collection going into the SIEM and understanding and removing duplication was a difficult task when your networks span 22 countries with 50,000 endpoints.
 
 I’d used Sankey diagrams before to show flows before so I thought that a Sankey might work. 
 
